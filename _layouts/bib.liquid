@@ -26,8 +26,6 @@
           <img class="publication-thumbnail" src="{{ entry_path }}" alt="{{ label }} · {{ description }}" title="{{ label }} · {{ description }}" loading="lazy" data-zoomable>
           {% if info.article %}
             <a class="preview-caption" href="{{ info.article }}">{{ label }}</a>
-          {% elsif info %}
-            <span class="preview-caption">{{ label }}</span>
           {% endif %}
         {% endif %}
         {% if info.license %}
