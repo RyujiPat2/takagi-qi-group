@@ -188,9 +188,12 @@
   ja: "位相空間上のGKP状態と古典シミュレーション"
   en: "Phase-space lattice of a GKP state and classical simulation"
 
-"2411.04766-concept.webp":
-  ja: "曲がった状態空間と局所的な幾何構造"
-  en: "Curved state space and its local geometry"
+"prx-16-031028.png":
+  ja: "量子幾何テンソルと純粋状態の漸近変換レート"
+  en: "Quantum geometric tensors and the asymptotic conversion rate of pure states"
+  journal: "PRX"
+  article: "https://journals.aps.org/prx/abstract/10.1103/qqf6-x85b"
+  image_url: "https://cdn.journals.aps.org/journals/PRX/key_images/10.1103/qqf6-x85b.png"
 
 "2410.24127-concept.webp":
   ja: "局所ゲートから回路全体に広がるランダム性"
@@ -200,9 +203,12 @@
   ja: "二つの量子ビットのマジックとテンソル積"
   en: "Magic of two qubits and their tensor product"
 
-"2410.23721-concept.webp":
-  ja: "非ガウス状態のステラランクによる階層"
-  en: "Stellar-rank hierarchy of non-Gaussian states"
+"quantum-10-2095.jpg":
+  ja: "ステラランクによる状態の階層と近似ステラランク"
+  en: "State hierarchy by stellar rank and approximate stellar rank"
+  journal: "Quantum"
+  article: "https://quantum-journal.org/papers/q-2026-05-05-2095/"
+  image_url: "https://quantum-journal.org/wp-content/uploads/2026/05/image-768x384.jpg"
 
 "2306.11237-concept.webp":
   ja: "事前共有したエンタングルメントと受信側の量子メモリ"
