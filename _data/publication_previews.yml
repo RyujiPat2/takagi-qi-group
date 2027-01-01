@@ -1,0 +1,344 @@
+# Bilingual thumbnail descriptions. Article illustrations and numbered PDF figures retain their sources.
+"2612.49197-concept.webp":
+  ja: "ガウス形の信号と二つの検出器"
+  en: "Gaussian probe and two detectors"
+
+"2612.49181-concept.webp":
+  ja: "相関のある一次元スピン鎖から仕事を取り出して電池に蓄える様子"
+  en: "Work extracted from a correlated spin chain and stored in a battery"
+
+"2612.46273-concept.webp":
+  ja: "格子上で重なる二つの論理演算の作用域"
+  en: "Overlapping supports of two logical operations on a lattice"
+
+"2612.45218.webp":
+  ja: "絡み合う二つの非古典的な錐"
+  en: "Two nonclassical cones linked by a ribbon"
+
+"2612.44550-concept.webp":
+  ja: "コヒーレンスを用いたゲートと測定の蒸留"
+  en: "Distilling gates and measurements using coherence"
+
+"2612.22818.webp":
+  ja: "観測結果から元の状態を推論する逆向きの過程"
+  en: "Retrodiction from an observed outcome"
+
+"2612.16341-concept.webp":
+  ja: "円周上の位相と横断ゲートの回転角"
+  en: "Phases and rotation angle of a transversal gate"
+
+"2612.11629.webp":
+  ja: "二つの観測で共有される結果の分布"
+  en: "Matching outcome distributions for two observers"
+
+"2611.39364-concept.webp":
+  ja: "格子上の論理演算とクリフォード階層"
+  en: "Logical operations on lattices at different levels of the Clifford hierarchy"
+
+"2610.40827-concept.webp":
+  ja: "ウィグナー関数の正負の領域と測定点"
+  en: "Positive and negative regions of a Wigner function with sampling points"
+
+"2610.37755-concept.webp":
+  ja: "位相空間分布とマジョライゼーション"
+  en: "Phase-space distribution and majorization"
+
+"2610.06787.webp":
+  ja: "複数の混合状態からエンタングルメントを蒸留する回路"
+  en: "Circuit for distilling entanglement from mixed states"
+
+"2610.01941.webp":
+  ja: "古典入力に対する量子出力の回転"
+  en: "Rotation of quantum outputs for classical inputs"
+
+"2609.40215.webp":
+  ja: "未知の状態からベル対を蒸留する様子"
+  en: "Distilling a Bell pair from unknown states"
+
+"2609.38168-concept.webp":
+  ja: "古典相関を用いたエンタングルメント回復の検証"
+  en: "Testing entanglement recovery through classical correlations"
+
+"2609.29954-concept.webp":
+  ja: "二つの信号の相関を検出する測定"
+  en: "Detecting correlations between two signals"
+
+"2606.12394-concept.webp":
+  ja: "雑音を含む量子ビットゲートの純化"
+  en: "Purification of noisy qubit gates"
+
+"2606.06318-concept.webp":
+  ja: "仕事取り出しの信頼性と蓄えた仕事"
+  en: "Work storage and reliability of extraction"
+
+"2605.30108-concept.webp":
+  ja: "複数の入力からのマジック状態蒸留"
+  en: "Magic state distillation from multiple inputs"
+
+"2605.15174.webp":
+  ja: "多様な入力から共通の量子リソースを蒸留する様子"
+  en: "Distilling a common resource from varied inputs"
+
+"2605.12331-concept.webp":
+  ja: "測定とフィードバックによる仕事取り出し"
+  en: "Measurement and feedback in work extraction"
+
+"2603.25358-concept.webp":
+  ja: "弱蒸留による測定結果の再現"
+  en: "Reproducing measurement statistics by weak distillation"
+
+"2405.06051-concept.webp":
+  ja: "固定点振幅増幅で目標に近づく状態"
+  en: "Approaching a target by fixed-point amplitude amplification"
+
+"2504.12373-concept.webp":
+  ja: "異なる初期状態に対して同じ手順で仕事を取り出す様子"
+  en: "Extracting work from different inputs using one protocol"
+
+"jps-2026-concept.webp":
+  ja: "エンタングルメント、仕事の取り出し、Tゲートを結ぶ量子リソース理論の枠組み"
+  en: "Quantum resource theories linking entanglement, work extraction, and the T gate"
+
+"prx-9-031053.png":
+  ja: "量子リソースと識別課題の関係"
+  en: "Quantum resources and discrimination tasks"
+  journal: "PRX"
+  article: "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.9.031053"
+  image_url: "https://cdn.journals.aps.org/journals/PRX/key_images/10.1103/PhysRevX.9.031053.png"
+
+"2603.01575-concept.webp":
+  ja: "同じ系に対する二つの観測結果の一致"
+  en: "Agreement between two observers measuring a system"
+
+"2602.22883-concept.webp":
+  ja: "光ピンセットに捕捉された原子と二つのスピン方向"
+  en: "Atoms in optical tweezers and opposite spin orientations"
+
+"2602.09788-concept.webp":
+  ja: "折り畳みによって対応する量子ビットの対"
+  en: "Qubit pairs related by a fold"
+
+"2512.21260-concept.webp":
+  ja: "チャネルをユニタリ拡大に変換する操作"
+  en: "Transforming a channel into a unitary dilation"
+
+"prx-quantum-6-040310.png":
+  ja: "ノイズを含む量子チャネルに対する対称性の検証"
+  en: "Checking symmetry across noisy quantum channels"
+  journal: "PRX Quantum"
+  article: "https://journals.aps.org/prxquantum/abstract/10.1103/jcd6-lft3"
+  image_url: "https://cdn.journals.aps.org/journals/PRXQUANTUM/key_images/10.1103/jcd6-lft3.png"
+
+"2404.07115.webp":
+  ja: "ガウス成分を組み合わせた光の波形"
+  en: "An optical profile built from Gaussian components"
+
+"2510.05642-concept.webp":
+  ja: "量子状態の変換と自由エネルギーの減少"
+  en: "Quantum state conversion and decreasing free energy"
+
+"2509.03619-concept.webp":
+  ja: "補助系へのユニタリ操作による純粋化の変換"
+  en: "Transforming purifications by acting on an auxiliary system"
+
+"2508.19890-concept.webp":
+  ja: "ビームスプリッターの二つの出力の相関"
+  en: "Correlations between the outputs of a beam splitter"
+
+"2507.22986-concept.webp":
+  ja: "正負の成分を持つ準確率の並べ替え"
+  en: "Reordering signed quasiprobabilities"
+
+"2507.23760.webp":
+  ja: "リソースコストと不可逆性のトレードオフ"
+  en: "Trade-off between resource cost and irreversibility"
+
+"2403.09187.webp":
+  ja: "量子メモリを使って中間状態を再利用する回路"
+  en: "Reusing intermediate states through quantum memory"
+
+"2408.13472-concept.webp":
+  ja: "対称性の制約下にある局所ランダム回路"
+  en: "Local random circuit constrained by symmetry"
+
+"2408.13475-concept.webp":
+  ja: "連続ゲートによる回転の広がり"
+  en: "Spread of rotations generated by continuous gates"
+
+"2505.02487.webp":
+  ja: "二つの仮説と判定境界"
+  en: "Two hypotheses and a decision threshold"
+
+"2404.03479-concept.webp":
+  ja: "ギブス分布の保存に伴うコヒーレンスコスト"
+  en: "Coherence cost of preserving a Gibbs distribution"
+
+"prx-quantum-6-010330.png":
+  ja: "マジックと非ガウス性をつなぐ魔法使いとクジラのイラスト"
+  en: "A wizard and whale linking magic and non-Gaussianity"
+  journal: "PRX Quantum"
+  article: "https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.6.010330"
+  image_url: "https://cdn.journals.aps.org/journals/PRXQUANTUM/key_images/10.1103/PRXQuantum.6.010330.png"
+
+"2407.03400-concept.webp":
+  ja: "未知の状態を含むブラックボックスからの仕事取り出し"
+  en: "Extracting work from an unknown state in a black box"
+
+"2412.13136-concept.webp":
+  ja: "位相空間上のGKP状態と古典シミュレーション"
+  en: "Phase-space lattice of a GKP state and classical simulation"
+
+"2411.04766-concept.webp":
+  ja: "曲がった状態空間と局所的な幾何構造"
+  en: "Curved state space and its local geometry"
+
+"2410.24127-concept.webp":
+  ja: "局所ゲートから回路全体に広がるランダム性"
+  en: "Randomness spreading from local gates across a circuit"
+
+"2307.08258-concept.webp":
+  ja: "二つの量子ビットのマジックとテンソル積"
+  en: "Magic of two qubits and their tensor product"
+
+"2410.23721-concept.webp":
+  ja: "非ガウス状態のステラランクによる階層"
+  en: "Stellar-rank hierarchy of non-Gaussian states"
+
+"2306.11237-concept.webp":
+  ja: "事前共有したエンタングルメントと受信側の量子メモリ"
+  en: "Shared entanglement and quantum memory at the receiver"
+
+"2308.12338-concept.webp":
+  ja: "触媒を介したコヒーレンスの増幅"
+  en: "Amplifying coherence with a catalyst"
+
+"2405.07720-concept.webp":
+  ja: "雑音のある回路の対称クリフォードトワリング"
+  en: "Symmetric Clifford twirling of a noisy circuit"
+
+"2310.09321-concept.webp":
+  ja: "非凸集合と複数コピーを用いた検出"
+  en: "Nonconvex set and a multicopy witness"
+
+"2310.09154-concept.webp":
+  ja: "非凸な自由状態の集合と識別課題での優位性"
+  en: "Nonconvex set of free states and a discrimination advantage"
+
+"2404.13048-concept.webp":
+  ja: "正負の係数で複数の操作を組み合わせる仮想蒸留"
+  en: "Virtual distillation combining operations with signed coefficients"
+
+"2303.00955-concept.webp":
+  ja: "測定結果の重み付き和による仮想蒸留"
+  en: "Virtual distillation from weighted measurement outcomes"
+
+"2208.09178-concept.webp":
+  ja: "推定の精度と必要なサンプル数"
+  en: "Precision of estimation and sample requirements"
+
+"2109.04457-concept.webp":
+  ja: "回路の雑音と推定値の不確かさ"
+  en: "Circuit noise and uncertainty in estimation"
+
+"2206.11086-concept.webp":
+  ja: "対称性・不可逆性・コヒーレンスの三者の関係"
+  en: "Trade-off among symmetry, irreversibility and coherence"
+
+"2106.12592-concept.webp":
+  ja: "触媒間の相関を用いたコヒーレンスの変換"
+  en: "Transforming coherence using correlated catalysts"
+
+"prx-quantum-3-010348.png":
+  ja: "リソースの生成コストと蒸留収量"
+  en: "Resource cost and distillation yield"
+  journal: "PRX Quantum"
+  article: "https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.3.010348"
+  image_url: "https://cdn.journals.aps.org/journals/PRXQUANTUM/key_images/10.1103/PRXQuantum.3.010348.png"
+
+"2006.12509-concept.webp":
+  ja: "雑音を緩和するためのリソースコスト"
+  en: "Resource cost of mitigating noise"
+
+"2102.07773.webp":
+  ja: "量子チャネルの符号付き線形結合"
+  en: "Signed linear combination of quantum channels"
+
+"2012.02215-concept.webp":
+  ja: "スーパーチャネルによる量子操作の変換"
+  en: "A superchannel transforming a quantum operation"
+
+"2010.11942-concept.webp":
+  ja: "量子チャネルの蒸留で達成できる性能の限界"
+  en: "Limit on achievable channel distillation performance"
+
+"2105.06448-concept.webp":
+  ja: "確率過程の量子モデルと誤り緩和"
+  en: "Quantum model of a stochastic process with error mitigation"
+
+"2009.11313-concept.webp":
+  ja: "無限次元の状態空間におけるリソースの定量化"
+  en: "Quantifying resources in an infinite-dimensional state space"
+
+"2009.11302.webp":
+  ja: "連続変数量子状態の位相空間分布"
+  en: "Phase-space profile of a continuous-variable quantum state"
+
+"1909.11677-concept.webp":
+  ja: "蒸留した状態と目標状態の近さ"
+  en: "Fidelity of the distilled state to a target"
+
+"1905.02173-concept.webp":
+  ja: "測定の補助によるガウス状態のスクイージングの集中"
+  en: "Measurement-assisted concentration of Gaussian squeezing"
+
+"1910.01125-channels.webp":
+  ja: "0と1が同じ出力になる定値チャネル（上）と、0と1を区別して伝えられるチャネル（下）"
+  en: "A constant channel maps both bits to the same output (top). A noiseless channel preserves the distinction (bottom)."
+
+"1909.01336.webp":
+  ja: "補助系を使うユニタリ操作"
+  en: "Implementing a unitary with an auxiliary system"
+
+"1812.10453.webp":
+  ja: "量子状態の回転と非対称性"
+  en: "Rotation and asymmetry of a quantum state"
+
+"1904.05840-concept.webp":
+  ja: "一回の操作でのリソース変換"
+  en: "One-shot resource conversion"
+
+"prl-122-140402.png":
+  ja: "量子リソースを用いた三つのサブチャネルの識別"
+  en: "Distinguishing three subchannels with a quantum resource"
+  journal: "PRL"
+  article: "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.122.140402"
+  image_url: "https://cdn.journals.aps.org/journals/PRL/key_images/10.1103/PhysRevLett.122.140402.png"
+
+"1708.09076-concept.webp":
+  ja: "局所的な対角化の前後での相関の変化"
+  en: "Change in correlations under local dephasing"
+
+"1901.03147-concept.webp":
+  ja: "二つのガウスチャネルを組み合わせた通信能力の活性化"
+  en: "Activation of communication capacity by combining two Gaussian channels"
+
+"1809.07030-concept.webp":
+  ja: "量子サイド情報を保持した状態の交換"
+  en: "Exchange of quantum states while retaining side information"
+
+"1804.04669-fig4.png":
+  ja: "有限スクイージングの三次位相状態のウィグナー関数"
+  en: "Wigner function of a finitely squeezed cubic phase state"
+  figure: "4"
+  source: "https://arxiv.org/pdf/1804.04669v2#page=16"
+
+"1707.00012-concept.webp":
+  ja: "符号化した三量子ビットゲートの誤りとリソースコスト"
+  en: "Error and resource cost of an encoded three-qubit gate"
+
+"prx-6-031039.png":
+  ja: "量子回路と誤り訂正を組み合わせたパズル"
+  en: "Puzzle pieces showing quantum circuits and error correction"
+  journal: "PRX"
+  article: "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.6.031039"
+  image_url: "https://cdn.journals.aps.org/journals/PRX/key_images/10.1103/PhysRevX.6.031039.png"
